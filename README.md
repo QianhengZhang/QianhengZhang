@@ -1,16 +1,15 @@
-## Hi there 👋
+# Qianheng (Joshua) Zhang
 
-<!--
-**QianhengZhang/QianhengZhang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD student in Geography at UW–Madison, working on machine learning, language and vision-language models, and geospatial AI.
 
-Here are some ideas to get you started:
+I build and evaluate AI systems for scientific and spatial workflows, with an emphasis on reliability, reproducibility, and real-world applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected research
+
+- [GeoAnalystBench](https://github.com/GeoDS/GeoAnalystBench) — Benchmarking LLM-generated spatial analysis workflows (Transactions in GIS, 2025).
+- [Spatial Epistemic Collapse](https://github.com/GeoDS/SpatialEpistemicCollapse) — Quantifying geographic bias in vision-language models (IJGIS, accepted).
+- [GNN Food Flow](https://github.com/GeoDS/GNNFoodFlow) — Graph learning for national-scale food flow prediction and scenario analysis.
+- [FireScope](https://github.com/GeoDS/OASIS_wildfire) — A bounded LLM agent for wildfire analysis.
+- [Hong Kong Music Atlas](https://github.com/QianhengZhang/HongKongMusicAtlas) — An award-winning interactive map of Cantopop.
+
+[Website](https://qianhengzhang.github.io/) · [Publications](https://qianhengzhang.github.io/publications/) · [Google Scholar](https://scholar.google.com/citations?user=yRdyv2YAAAAJ)
